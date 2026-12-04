@@ -118,6 +118,5 @@ http://localhost:5173
 * Camera tilt can affect height measurements.
 * Missing EXIF data can reduce accuracy.
 * AI size priors only cover supported object classes.
-* Precision Mode requires a correctly printed marker at the known scale.
 * SmartMeasure is a **portfolio/research project**, not a certified measuring instrument.
 
